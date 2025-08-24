@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BioLife – Здоровье и энергия</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/media.css">
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">BioLife</div>
+        <div class="menu">
+          <a href="#gallery">Продукция</a>
+          <a href="#pricing">Тарифы</a>
+          <a href="#contact">Контакты</a>
+        </div>
+        <div class="burger" id="burger">
+          <span></span><span></span><span></span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Био-добавки для здоровья</h1>
+    <p>Естественная энергия и забота о вашем теле каждый день</p>
+    <button onclick="location.href='about.html'">Узнать больше</button>
+  </section>
+
+  <section id="gallery" class="gallery container">
+    <div class="gallery-item">
+      <img src="img/depositphotos_34209011-stock-photo-dietary-supplements-variety-pills-vitamin.jpg" alt="">
+      <div class="gallery-caption">Витамины</div>
+    </div>
+    <div class="gallery-item">
+      <img src="img/prots.jpg" alt="">
+      <div class="gallery-caption">Протеины</div>
+    </div>
+  <div class="gallery-item">
+        <img src="img/healthy-superfoods-thumb.jpg" alt="">
+        <div class="gallery-caption">Суперфуды</div>
+    </div>
+    </div>
+    <div class="gallery-item">
+      <img src="img/photo_2025-08-24_15-01-25.jpg" alt="">
+      <div class="gallery-caption">Минералы</div>
+    </div>
+  </section>
+
+  <section id="pricing" class="pricing container">
+    <h2>Наши тарифы</h2>
+    <div class="pricing-grid">
+      <div class="tariff">
+        <h3>Базовый</h3>
+        <p>✔ Витамины</p>
+        <p>✔ Протеины</p>
+        <p>✖ Персональная консультация</p>
+        <button>Купить</button>
+      </div>
+      <div class="tariff">
+        <h3>Стандарт</h3>
+        <p>✔ Витамины</p>
+        <p>✔ Протеины</p>
+        <p>✔ Персональная консультация</p>
+        <button>Купить</button>
+      </div>
+      <div class="tariff">
+        <h3>Премиум</h3>
+        <p>✔ Всё включено</p>
+        <p>✔ Бесплатная доставка</p>
+        <p>✔ Персональная консультация</p>
+        <button>Купить</button>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="contact" class="contact">
+    <h2>Связаться с нами</h2>
+    <form action="mailto:example@email.com" method="post" enctype="text/plain">
+      <input type="text" name="name" placeholder="Ваше имя" required>
+      <input type="email" name="email" placeholder="Ваш Email" required>
+      <textarea name="message" rows="5" placeholder="Ваше сообщение" required></textarea>
+      <label>
+        <input type="checkbox" required> Я согласен с обработкой данных
+      </label>
+      <button type="submit" class="submit">Отправить</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 BioLife. Все права защищены.</p>
+    <div class="socials">
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+      <a href="#">Telegram</a>
+    </div>
+  </footer>
+
+   <script src="js/main.js"></script>
+</body>
+</html>
